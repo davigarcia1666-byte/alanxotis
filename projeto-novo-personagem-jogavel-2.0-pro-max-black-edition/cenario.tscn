@@ -1,0 +1,59 @@
+[gd_scene load_steps=4 format=3 uid="uid://bmttmdcgquw4a"]
+
+[ext_resource type="Texture2D" uid="uid://v4fnqfgorfv" path="res://sprite/9955777-pixel-art-arcade-game-cena-com-arvore-lago-flutuante-ilha-cerca-bandeira-e-nuvens-fundo-8-bit-vetor.jpg" id="1_n05cq"]
+[ext_resource type="PackedScene" uid="uid://bcjye4qb646xt" path="res://character_body_2d.tscn" id="2_2ejdw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y10gr"]
+size = Vector2(195, 129)
+
+[node name="cenario" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 4)
+scale = Vector2(0.597917, 0.731073)
+texture = ExtResource("1_n05cq")
+centered = false
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_2ejdw")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(100, 407)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(288, 542)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(571, 431)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4"]
+position = Vector2(863, 543)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5"]
+position = Vector2(1054, 410)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6"]
+position = Vector2(478, 671)
+shape = SubResource("RectangleShape2D_y10gr")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="StaticBody2D6/CollisionShape2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6/CollisionShape2D/StaticBody2D6"]
+position = Vector2(200, 6)
+shape = SubResource("RectangleShape2D_y10gr")
